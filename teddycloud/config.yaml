@@ -1,6 +1,6 @@
 ---
 name: TeddyCloud
-version: dev
+version: "0.5.8"
 slug: teddycloud
 description: An alternative server for your Toniebox
 url: https://github.com/mrueg/addon-teddycloud
